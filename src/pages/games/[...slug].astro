@@ -13,6 +13,8 @@ const { game } = Astro.props;
 <h1 class="text-4xl font-bold mb-4">{game.data.title}</h1>
 {game.data.cover && <img src={game.data.cover} class="w-full rounded-lg mb-6" />}
 <p class="text-lg text-gray-300 mb-6">{game.data.description}</p>
-<div class="flex gap-2 mb-8">{game.data.tags.map(tag => <span class="px-3 py-1 bg-gray-800 rounded text-sm">{tag}</span>)}</div>
+<div class="text-sm text-gray-400 mb-8">
+  {game.data.tags.map((tag, i) => `${tag}${i < game.data.tags.length - 1 ? ' ● ' : ''}`)}
+</div>
 {game.data.gallery && <div class="grid md:grid-cols-2 gap-4">{game.data.gallery.map(img => <img src={img} class="rounded-lg" />)}</div>}
 </main></Layout>
