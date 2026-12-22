@@ -1,9 +1,10 @@
 ---
 title: "RESCUE"
-description: "Elite 8-man special forces. Rescue women and children POWs from warzones."
-tags: ["game-dev", "unity", "tactical", "top-down", "humanitarian", "co-op"]
-status: "wip"
+description: "Fast-paced helicopter rescue in disaster zones."
 cover: "/games/rescue.png"
-gallery: ["/games/rescue.png"]
+platform: "Android"
+genre: "Simulation"
+releaseDate: "2023-03-10"
+downloadUrl: "https://play.google.com/store/apps/details?id=com.yourstudio.rescue"
 ---
-Top-down tactical shooter where victory is measured in lives saved, not kills.
+Pilot rescue choppers through earthquakes, floods, and fires. Physics-based rope mechanics and time pressure.

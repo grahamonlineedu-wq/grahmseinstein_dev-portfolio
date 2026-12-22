@@ -1,9 +1,10 @@
 ---
 title: "The Heist"
-description: "4v4 asymmetric multiplayer. Robbers pull off heists while SWAT shuts them down."
-tags: ["game-dev", "unity", "multiplayer", "fps", "co-op", "pvp"]
-status: "wip"
+description: "Co-op crime planning. Case the joint, then execute."
 cover: "/games/the-heist.png"
-gallery: ["/games/the-heist.png"]
+platform: "Android"
+genre: "Strategy"
+releaseDate: "2024-05-05"
+downloadUrl: "https://play.google.com/store/apps/details?id=com.yourstudio.heist"
 ---
-Robbers vs SWAT. Hack, loot, escape. Built in Unity with weight mechanics.
+Plan every step: crew, entry, getaway. Procedural security systems mean no two heists play the same.

@@ -1,9 +1,10 @@
 ---
-title: "Archery: The Assassin's Shadow"
-description: "Stealth archery game where you eliminate targets from the shadows. Built in Godot."
-tags: ["game-dev", "godot", "stealth", "3d"]
-status: "wip"
+title: "Archery Assassins: Shadow"
+description: "Stealth archery with shadow mechanics. One shot, one kill."
 cover: "/games/archery-screenshot.png"
-gallery: ["/games/archery-screenshot.png"]
+platform: "Android"
+genre: "Stealth Action"
+releaseDate: "2023-09-01"
+downloadUrl: "https://play.google.com/store/apps/details?id=com.yourstudio.archery"
 ---
-A third-person stealth game focused on bow combat and silent takedowns.
+Become a shadow archer. Use light, darkness, and physics-based arrows to eliminate targets. 50+ campaign missions.

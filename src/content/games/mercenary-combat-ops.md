@@ -1,9 +1,10 @@
 ---
 title: "Mercenary Combat Ops"
-description: "Tactical top-down shooter. Hire mercs, complete contracts, survive."
-tags: ["game-dev", "godot", "tactical", "2d", "co-op"]
-status: "wip"
+description: "Tactical FPS with squad commands and destructible cover."
 cover: "/games/mercenary-combat-ops.png"
-gallery: ["/games/mercenary-combat-ops.png"]
+platform: "Android"
+genre: "FPS"
+releaseDate: "2024-01-20"
+downloadUrl: "https://play.google.com/store/apps/details?id=com.yourstudio.mco"
 ---
-Squad-based tactical shooter with permadeath mechanics. 4-player co-op + 4v4 PvP.
+Lead an elite mercenary squad. Realistic ballistics, squad tactics, and 8 multiplayer maps. No pay-to-win.
