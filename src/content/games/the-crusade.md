@@ -2,9 +2,7 @@
 title: "The Crusade"
 description: "Real-time medieval RTS. Command 1000+ units."
 cover: "/games/the-crusade.png"
-platform: "Android"
-genre: "RTS"
-releaseDate: "2023-11-11"
-downloadUrl: "https://play.google.com/store/apps/details?id=com.yourstudio.crusade"
+tags: ["rts", "medieval", "strategy"]
+status: "released"
 ---
-Massive battles, castle sieges, and diplomacy. 4 factions, campaign + skirmish. Optimized for mobile.
+Command massive medieval armies. Siege castles and forge alliances in this mobile RTS.

@@ -2,9 +2,7 @@
 title: "The Heist"
 description: "Co-op crime planning. Case the joint, then execute."
 cover: "/games/the-heist.png"
-platform: "Android"
-genre: "Strategy"
-releaseDate: "2024-05-05"
-downloadUrl: "https://play.google.com/store/apps/details?id=com.yourstudio.heist"
+tags: ["strategy", "co-op", "crime"]
+status: "released"
 ---
-Plan every step: crew, entry, getaway. Procedural security systems mean no two heists play the same.
+Plan the perfect heist with friends. Procedural security means no two jobs are the same.
